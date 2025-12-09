@@ -1,0 +1,222 @@
+/* Struktur Dasar & Reset */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Warna latar belakang ungu muda/putih sesuai gambar */
+    background-color: #f8f0f8; 
+    color: #333;
+}
+
+/* Header & Navbar */
+.navbar {
+    background-color: #6a9c76; /* Warna Hijau Tua untuk Navbar */
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed; /* Membuat navbar tetap di atas */
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.hyundai-logo {
+    height: 30px; /* Sesuaikan ukuran logo */
+    background-color: white;
+    padding: 5px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.8em;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+main {
+    /* Memberi ruang di atas agar konten tidak tertutup navbar */
+    padding-top: 60px; 
+}
+
+/* Judul Tag Section (HOME PAGE, ABOUT THE COMPANY, CONTACT) */
+.section-title-tag {
+    color: #9c6a76; /* Warna ungu/pink gelap untuk judul tag */
+    padding: 5px 20px;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+/* Struktur Konten Section */
+.content-section {
+    padding: 20px 0;
+}
+
+.section-content {
+    background-color: white;
+    width: 70%;
+    margin: 20px auto 40px auto;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.subsection-title {
+    text-align: center;
+    font-size: 1.5em;
+    color: #333;
+    margin-top: 0;
+}
+
+/* HOME PAGE Styling */
+.home-section {
+    text-align: center;
+}
+
+.home-content h1 {
+    font-size: 2em;
+    margin-bottom: 5px;
+}
+
+.home-content p {
+    font-size: 1.1em;
+    color: #666;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ABOUT THE COMPANY Styling */
+.about-content p {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.prof-title {
+    margin-top: 30px;
+}
+
+/* CONTACT Section Styling */
+.contact-section {
+    text-align: center;
+}
+
+.contact-box {
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 30px;
+    overflow: hidden;
+}
+
+.contact-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.2; /* Membuat gambar latar belakang pudar */
+    z-index: 1;
+}
+
+.contact-form, .contact-info {
+    z-index: 2; /* Memastikan form dan info di atas gambar */
+    width: 45%;
+    min-width: 250px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.7); /* Latar belakang semi-transparan */
+}
+
+/* Form Styling */
+.contact-form label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.contact-form button {
+    background-color: #6a9c76; /* Warna Hijau Tombol KIRIM */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+    display: block;
+    width: 100px;
+    text-align: center;
+}
+
+/* Contact Info Styling */
+.contact-info {
+    text-align: left;
+    line-height: 1.8;
+}
+
+.contact-info p {
+    margin: 5px 0;
+}
+
+/* Footer */
+.footer {
+    background-color: #6a9c76; /* Warna Hijau Tua Footer */
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.8em;
+    width: 100%;
+}
+
+/* Responsif Sederhana */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding-bottom: 10px;
+    }
+    .navbar nav {
+        margin-top: 10px;
+    }
+    .section-content {
+        width: 90%;
+        padding: 20px;
+    }
+    .contact-box {
+        flex-direction: column;
+        align-items: center;
+    }
+    .contact-form, .contact-info {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
